@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['oil', 'scratch', 'stain']
+
+roboflow:
+  workspace: g-deepti-raj
+  project: mobile-surface-inst-segmentation
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/g-deepti-raj/mobile-surface-inst-segmentation/dataset/2
